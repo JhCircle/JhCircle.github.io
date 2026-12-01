@@ -28,7 +28,7 @@ I am seeking job opportunities related to LLMs.
 Feel free to reach out via email at [jamse_yuan@163.com](mailto:jamse_yuan@163.com) 🤗 for relevant opportunities or potential collaborations —— I’m always open to research discussions!
 
 # 🔥 News
-- 2026.12: &nbsp;🎉🎉** Invited talk at Bytedance, Seed on "How Do Decoder-Only LLMs Perceive Users?"**.
+- 2026.12: &nbsp;🎉🎉 ** Invited talk at Bytedance, Seed on "How Do Decoder-Only LLMs Perceive Users?"** .
   
 - 2026.05: &nbsp;🎉🎉 Our Query-as-Anchor accepted to KDD 2026 !!!
 
