@@ -28,6 +28,8 @@ I am seeking job opportunities related to LLMs.
 Feel free to reach out via email at [jamse_yuan@163.com](mailto:jamse_yuan@163.com) 🤗 for relevant opportunities or potential collaborations —— I’m always open to research discussions!
 
 # 🔥 News
+- 2026.12: &nbsp;🎉🎉** Invited talk at Bytedance, Seed on "How Do Decoder-Only LLMs Perceive Users?"**.
+  
 - 2026.05: &nbsp;🎉🎉 Our Query-as-Anchor accepted to KDD 2026 !!!
 
 - 2026.03: &nbsp;🎉🎉 Our ATLAS (agent rl for routing) accepted to ACL 2026 Finding !!! Congratulations to Wu !
@@ -188,9 +190,9 @@ AAAI 2026 Oral
 - *2021–2022* Outstanding Student in USST
 - *2020–2021* First-Class Scholarship for Academic Excellence in USST
 
-# 📖 Educations
+<!-- # 📖 Educations
 - *2024.06 - now*, Artificial Intelligence, East China Normal University. 
-- *2020.09 - 2024.06*, Computer Science & Technology, University of Shanghai for Science and Technology. 
+- *2020.09 - 2024.06*, Computer Science & Technology, University of Shanghai for Science and Technology. -->
 
 # ✍️ Service
 
