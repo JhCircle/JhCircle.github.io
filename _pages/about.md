@@ -180,7 +180,7 @@ AAAI 2026 Oral
 - [Draw ALL Your Imagine: A Holistic Benchmark and Agent Framework for Complex Instruction-based Image Generation](https://arxiv.org/abs/2505.24787) Yucheng Zhou, **Jiahao Yuan**, Qianning Wang
 - [Instruction-aware User Embedding via Synergistic Language and Representation Modeling](https://arxiv.org/abs/2510.11016) Ziyi Gao\*, Yike Xu\*, **Jiahao Yuan**, Baokun Wang, Jinyong Wen, Xiaotong Lin, Yun Liu, Xing Fu, Yu Cheng, Yongchao Liu, Weiqiang Wang, Zhongle Xie
 
-# 🎖 Honors and Awards
+<!-- # 🎖 Honors and Awards
 - *2025–2026* National Scholarship, East China Normal University
 - *2023–2024* First-Class Scholarship for Academic Excellence in USST
 - *2023* IoT Track, Chinese Collegiate Computing Competition, **First Prize**
@@ -190,7 +190,7 @@ AAAI 2026 Oral
 - *2021–2022* Outstanding Student in USST
 - *2020–2021* First-Class Scholarship for Academic Excellence in USST
 
-<!-- # 📖 Educations
+# 📖 Educations
 - *2024.06 - now*, Artificial Intelligence, East China Normal University. 
 - *2020.09 - 2024.06*, Computer Science & Technology, University of Shanghai for Science and Technology. -->
 
